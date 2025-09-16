@@ -1,0 +1,21 @@
+# (X): Node files:
+node_modules/
+
+# (X): Build artifacts:
+dist/
+build/
+
+# (X): Environment files:
+.env
+.env.local
+
+# (X): Logs:
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# (X): Editor files:
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
